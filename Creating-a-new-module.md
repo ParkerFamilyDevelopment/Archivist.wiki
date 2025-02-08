@@ -1,11 +1,17 @@
 In order to create a new module you will need to create the following:
 
 Directory: module_name
+
 File: name.txt
+
 File: author.txt
+
 File: index.php
+
 File: functions.php (Optional)
+
 File: installer_functions.php (Optional)
+
 File: uninstaller_functions.php (Optional)
 
 When accessing your module within Archivist you will navigate to yourdomain/?mod=module_name
